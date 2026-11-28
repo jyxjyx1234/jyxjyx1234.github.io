@@ -543,6 +543,10 @@ permalink: /all_plugins/
 
  
 
+## [小金井荘と金色の揚羽蝶 gpt-6.2-sol](/games/211)
+
+ 
+
 ## [少女狩りSakura-32B](/games/22)
 
  
