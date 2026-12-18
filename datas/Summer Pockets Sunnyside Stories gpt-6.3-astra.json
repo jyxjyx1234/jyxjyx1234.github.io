@@ -2,11 +2,15 @@
     "name": "Summer Pockets Sunnyside Stories gpt-6.3-astra",
     "urls": [
         {
-            "name": "Summer Pockets Sunnyside Stories gpt-6.3-astra.7z",
-            "url": "resources/Summer Pockets Sunnyside Stories gpt-6.3-astra.7z"
+            "name": "Summer Pockets Sunnyside Stories gpt-6.3-astra.7z.001",
+            "url": "resources/Summer Pockets Sunnyside Stories gpt-6.3-astra.7z.001"
+        },
+        {
+            "name": "Summer Pockets Sunnyside Stories gpt-6.3-astra.7z.002",
+            "url": "resources/Summer Pockets Sunnyside Stories gpt-6.3-astra.7z.002"
         }
     ],
-    "comment": "双语对照，详见使用说明",
+    "comment": "双语对照，详见使用说明。\n- 202612182207更新：补充了ed部分缺失的特效文本。。请将所有分卷下载到同一文件夹，用 7-Zip 打开 .7z.001 解压。",
     "idx": 213,
-    "times": "2026-12-18 01:53:10"
+    "times": "2026-12-18 22:08:19"
 }
